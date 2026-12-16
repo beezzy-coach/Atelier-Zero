@@ -21,7 +21,7 @@ Le squelette fonctionne déjà de bout en bout (fichiers de l'usine → API Go �
 | Couche | Techno |
 |---|---|
 | Configuration de l'usine | Fichiers YAML (`config/usine/`) : machines, produits et gammes, causes d'arrêt, vérifications réglementaires |
-| Backend | Go 1.24, bibliothèque standard `net/http`, pgx |
+| Backend | Go 1.25, bibliothèque standard `net/http`, pgx |
 | Base de données | PostgreSQL 16 |
 | Frontend | SvelteKit 3 (Svelte 5), TypeScript, application monopage pensée pour la tablette |
 | Simulateur d'usine | Python 3.12, SimPy |
@@ -68,7 +68,7 @@ Le simulateur fait tomber les machines en panne et les redémarre, comme le fera
 # Terminal 1 — base de données seule
 docker compose up db
 
-# Terminal 2 — API (Go 1.24 : https://go.dev/dl)
+# Terminal 2 — API (Go 1.25 : https://go.dev/dl)
 cd api && go run ./cmd/api
 
 # Terminal 3 — frontend (Node 22)
