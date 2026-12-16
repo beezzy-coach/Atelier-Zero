@@ -1,0 +1,56 @@
+# Machines de l'usine de démonstration.
+# Ce fichier se modifie directement depuis l'interface web de GitHub (bouton ✏️), sans rien installer.
+# Il est relu par l'API au démarrage (base vide) et par le simulateur.
+#
+# Champs :
+#   code              identifiant court, unique (lettres, chiffres, tirets)
+#   nom               nom affiché dans l'application
+#   poste             poste ou îlot de l'atelier
+#   type              famille de machine
+#   cadence_h         pièces par heure à la cadence nominale
+#   rebut_pct         taux de rebut habituel, en %
+#   pannes_par_jour   nombre moyen d'arrêts non planifiés par jour de production
+#
+# TODO: À compléter par l'ingénieur procédés (ATZ-004) — paramètres réalistes de chaque machine
+# (temps de réglage, durée moyenne des pannes, pannes types), selon le secteur choisi dans ATZ-001.
+
+machines:
+  - code: TOUR-01
+    nom: Tour CN Mazak
+    poste: Usinage
+    type: tour
+    cadence_h: 30
+    rebut_pct: 2.0
+    pannes_par_jour: 1.5
+
+  - code: FRAI-01
+    nom: Centre d'usinage 3 axes
+    poste: Usinage
+    type: fraiseuse
+    cadence_h: 20
+    rebut_pct: 3.0
+    pannes_par_jour: 2.0
+
+  - code: PLIE-01
+    nom: Presse plieuse
+    poste: Tôlerie
+    type: presse
+    cadence_h: 60
+    rebut_pct: 1.5
+    pannes_par_jour: 1.0
+
+  - code: SOUD-01
+    nom: Robot de soudure
+    poste: Assemblage
+    type: robot
+    cadence_h: 25
+    rebut_pct: 2.5
+    pannes_par_jour: 0.8
+
+  - code: CTRL-01
+    nom: Poste de contrôle final
+    poste: Contrôle
+    type: controle
+    cadence_h: 80
+    rebut_pct: 0.5
+    pannes_par_jour: 0.3

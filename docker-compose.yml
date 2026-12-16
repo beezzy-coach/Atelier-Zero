@@ -1,0 +1,62 @@
+# Lancement de tout le projet : docker compose up --build
+services:
+  db:
+    image: postgres:16-alpine
+    environment:
+      POSTGRES_USER: ${POSTGRES_USER:-atelier}
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:-atelier}
+      POSTGRES_DB: ${POSTGRES_DB:-atelier}
+    ports:
+      - "${DB_PORT:-5432}:5432"
+    volumes:
+      - db-data:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U ${POSTGRES_USER:-atelier}"]
+      interval: 3s
+      retries: 20
+
+  api:
+    build: ./api
+    environment:
+      DATABASE_URL: postgres://${POSTGRES_USER:-atelier}:${POSTGRES_PASSWORD:-atelier}@db:5432/${POSTGRES_DB:-atelier}?sslmode=disable
+      FACTORY_DIR: /config/usine
+      SEED_DAYS: ${SEED_DAYS:-7}
+    volumes:
+      - ./config/usine:/config/usine:ro
+    ports:
+      - "8000:8000"
+    depends_on:
+      db:
+        condition: service_healthy
+
+  frontend:
+    build: ./frontend
+    environment:
+      VITE_API_URL: http://localhost:8000
+    ports:
+      - "5173:5173"
+    depends_on:
+      - api
+
+  adminer:
+    image: adminer
+    ports:
+      - "8080:8080"
+    depends_on:
+      - db
+
+  # Simulateur de l'usine : docker compose --profile simulation up
+  simulator:
+    build: ./simulator
+    profiles: ["simulation"]
+    environment:
+      API_URL: http://api:8000
+      FACTORY_DIR: /config/usine
+      ACCELERATION: ${ACCELERATION:-60}
+    volumes:
+      - ./config/usine:/config/usine:ro
+    depends_on:
+      - api
+
+volumes:
+  db-data:

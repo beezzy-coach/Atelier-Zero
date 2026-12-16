@@ -1,0 +1,31 @@
+# Causes d'arrêt proposées à l'opérateur quand il déclare un arrêt machine.
+# Ce fichier se modifie directement depuis l'interface web de GitHub (bouton ✏️).
+#
+# Catégories :
+#   planifie       arrêt prévu (pause, maintenance préventive, pas de commande) : ne pénalise pas le TRS
+#   panne          défaillance de la machine
+#   organisation   manque de matière, d'opérateur, attente qualité…
+#   reglage        changement de série, réglage
+#
+# TODO: À compléter par l'ingénieur maintenance (ATZ-009) — liste normalisée et complète des causes,
+# avec un code court, un libellé compréhensible par un opérateur et la catégorie.
+
+causes:
+  - code: PAUSE
+    libelle: Pause
+    categorie: planifie
+  - code: PREV
+    libelle: Maintenance préventive
+    categorie: planifie
+  - code: PANNE-MECA
+    libelle: Panne mécanique
+    categorie: panne
+  - code: PANNE-ELEC
+    libelle: Panne électrique
+    categorie: panne
+  - code: MATIERE
+    libelle: Manque de matière
+    categorie: organisation
+  - code: REGLAGE
+    libelle: Changement de série
+    categorie: reglage

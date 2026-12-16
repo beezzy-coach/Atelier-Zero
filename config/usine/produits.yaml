@@ -1,0 +1,32 @@
+# Produits fabriqués par l'usine de démonstration, avec leur gamme de fabrication.
+# Ce fichier se modifie directement depuis l'interface web de GitHub (bouton ✏️).
+#
+# Une gamme est la liste ordonnée des opérations : sur quelle machine, et combien de temps par pièce.
+#
+# TODO: À compléter par l'ingénieur procédés (ATZ-003) — nomenclature (composants, matières)
+# et gamme complète de 3 produits réalistes.
+# TODO: À implémenter par le développeur (ATZ-020) — l'API n'importe pas encore ce fichier.
+
+produits:
+  - code: SUP-100
+    nom: Support de fixation acier
+    gamme:
+      - operation: Découpe et pliage
+        machine: PLIE-01
+        temps_s: 60
+      - operation: Perçage
+        machine: FRAI-01
+        temps_s: 180
+      - operation: Contrôle final
+        machine: CTRL-01
+        temps_s: 45
+
+  - code: AXE-200
+    nom: Axe usiné
+    gamme:
+      - operation: Tournage
+        machine: TOUR-01
+        temps_s: 120
+      - operation: Contrôle final
+        machine: CTRL-01
+        temps_s: 45

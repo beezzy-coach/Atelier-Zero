@@ -1,0 +1,27 @@
+# Go
+api/bin/
+*.exe
+
+# Node / SvelteKit
+node_modules/
+.svelte-kit/
+frontend/build/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# Environnement
+.env
+.env.*
+!.env.example
+
+# Logs
+*.log
+
+# OS / IDE
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

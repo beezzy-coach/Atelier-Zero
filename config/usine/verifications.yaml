@@ -1,0 +1,19 @@
+# Vérifications réglementaires périodiques des équipements de l'atelier.
+# Ce fichier se modifie directement depuis l'interface web de GitHub (bouton ✏️).
+#
+# periodicite_mois : intervalle entre deux vérifications, en mois.
+#
+# TODO: À compléter par l'ingénieur QHSE (ATZ-013) — liste des vérifications obligatoires d'un petit atelier
+# (appareils de levage, installations électriques, extincteurs, équipements sous pression…),
+# avec la périodicité réglementaire et le texte de référence.
+
+verifications:
+  - code: ELEC
+    libelle: Vérification des installations électriques
+    periodicite_mois: 12
+  - code: EXTINCT
+    libelle: Vérification des extincteurs
+    periodicite_mois: 12
+  - code: LEVAGE
+    libelle: Vérification des appareils de levage
+    periodicite_mois: 6
