@@ -96,12 +96,12 @@ L'équipe échange dans l'onglet **[Discussions](https://github.com/beezzy-coach
 
 | Catégorie | Pour quoi faire |
 |---|---|
-| 📣 Annonces | Informations importantes de l'équipe (mainteneurs uniquement) |
-| 🙏 Questions techniques | Bloqué sur un ticket ? Posez la question ; la meilleure réponse est marquée comme solution |
-| 💬 Entraide | Pair programming, retours d'expérience, coups de main |
-| 💡 Idées | Proposer une fonctionnalité avant d'en faire un ticket |
-| 🗓️ Points hebdo | Ce qui est fait, ce qui bloque, ce qui arrive |
-| 🗳️ Sondages | Votes : choix techniques, priorités, créneaux |
+| 📣 Announcements | Informations importantes de l'équipe (mainteneurs uniquement) |
+| 🙏 Q&A | Bloqué sur un ticket ? Posez la question ; la meilleure réponse est marquée comme solution |
+| 💬 General | Entraide, points hebdo (ce qui est fait, ce qui bloque, ce qui arrive) |
+| 💡 Ideas | Proposer une fonctionnalité avant d'en faire un ticket |
+| 🗳️ Polls | Votes : choix techniques, priorités, créneaux |
+| 🙌 Show and tell | Montrer une maquette, un schéma, une fonctionnalité terminée |
 
 Règles : un sujet = une discussion ; citez le ticket concerné (`ATZ-0XX`) ; un bug ou une tâche va dans les **Issues**, pas dans Discussions ; jamais de secret (`.env`, mots de passe, clés) dans un message.
 
