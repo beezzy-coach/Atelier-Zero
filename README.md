@@ -105,12 +105,12 @@ Toute la documentation du projet vit dans le **[wiki](https://github.com/beezzy-
 | Page du wiki | Contenu |
 |---|---|
 | [Cahier des charges](https://github.com/beezzy-coach/Atelier-Zero/wiki/Cahier-des-charges) | À qui sert l'outil, personas, modules, règles métier |
-| [Usine de démo](https://github.com/beezzy-coach/Atelier-Zero/wiki/Usine-de-demo) | Secteur, produits, flux, fiches machines |
+| [Usine de démo](https://github.com/beezzy-coach/Atelier-Zero/wiki/Usine-de-démo) | Secteur, produits, flux, fiches machines |
 | [Production et TRS](https://github.com/beezzy-coach/Atelier-Zero/wiki/Production-et-TRS) | Définition du TRS, causes d'arrêt |
 | [Automatisme](https://github.com/beezzy-coach/Atelier-Zero/wiki/Automatisme) | Table d'échange, états machines, modèle OPC UA / MQTT |
 | [Maintenance](https://github.com/beezzy-coach/Atelier-Zero/wiki/Maintenance) | AMDEC, plans préventifs |
-| [Qualité](https://github.com/beezzy-coach/Atelier-Zero/wiki/Qualite) | Typologie des défauts, méthode 8D |
-| [Sécurité](https://github.com/beezzy-coach/Atelier-Zero/wiki/Securite) | Vérifications réglementaires, registre des incidents |
+| [Qualité](https://github.com/beezzy-coach/Atelier-Zero/wiki/Qualité) | Typologie des défauts, méthode 8D |
+| [Sécurité](https://github.com/beezzy-coach/Atelier-Zero/wiki/Sécurité) | Vérifications réglementaires, registre des incidents |
 | [Architecture technique](https://github.com/beezzy-coach/Atelier-Zero/wiki/Architecture) | Modèle de données, API, configuration |
 | [Backlog](https://github.com/beezzy-coach/Atelier-Zero/wiki/Backlog) | User Stories par module |
 | [Glossaire](https://github.com/beezzy-coach/Atelier-Zero/wiki/Glossaire) | TRS, GMAO, AMDEC, 8D, MTBF, MTTR… |
